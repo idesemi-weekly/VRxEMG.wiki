@@ -26,4 +26,7 @@ __A__
 
 ![aaa](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Rainbow-diagram-ROYGBIV.svg/2560px-Rainbow-diagram-ROYGBIV.svg.png)
 
+![image](https://github.com/user-attachments/assets/5b666c9c-012a-4e1b-a5df-9f3e92dc1eb4)
+
+
 ***
