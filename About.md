@@ -9,4 +9,4 @@ _As part of our Master's degree curriculum, we are required to complete a 4-mont
 
 ## How did we make it happen ?
 
-To do.
+To do
