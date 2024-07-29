@@ -2,6 +2,8 @@
 
 Welcome to the VRxEMG Wiki! This wiki serves as a comprehensive guide to understanding, setting up, and developing with the VRxEMG system. Whether you're a developer, researcher, or enthusiast, you'll find the information you need to get started and make the most out of this innovative project.
 
+
+
 ## Table of Contents
 
 - [Introduction](#introduction)
@@ -9,12 +11,13 @@ Welcome to the VRxEMG Wiki! This wiki serves as a comprehensive guide to underst
   - [System Requirements](#system-requirements)
   - [Installation Guide](#installation-guide)
 - [Basic Setup](#basic-setup)
-- [Development](#development)
 - [Contact](#contact)
+
 
 ## Introduction
 
 VRxEMG is a cutting-edge project that integrates electromyography (EMG) signals with virtual reality (VR) environments. By leveraging muscle responses and nerve stimulation, users can interact with VR applications without traditional controllers, creating a unique and immersive experience.
+
 
 ## Getting Started
 
@@ -34,6 +37,7 @@ Follow the steps below to install VRxEMG:
 2. Install the required dependencies.
 3. Set up your VR headset by sideloading the APK, and the EMG sensors according to the manufacturer's instructions.
 
+
 ## Basic Setup
 
 To get started with VRxEMG:
@@ -43,12 +47,6 @@ To get started with VRxEMG:
 3. Calibrate the EMG device using the built-in calibration tool.
 4. Start your VR application and begin interacting using EMG signals.
 
-## Development
-
-The VRxEMG project is organized into several modules, each responsible for a specific aspect of the system. The main modules include:
-
-- **EMG Signal Processing**: Handles the acquisition and processing of EMG signals.
-- **VR Integration**: Manages the interaction between EMG signals and the VR environment.
 
 ## Contact
 
